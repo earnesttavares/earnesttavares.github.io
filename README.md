@@ -12,7 +12,7 @@ This portfolio documents cybersecurity projects, labs, and workshops completed t
 
 ### ⚒️ TOOLS & TECHNOLOGIES USED
 
-| Domain | Tool, Technology & Frameworks | 
+| Domain | Tools, Technologies & Frameworks | 
 | :--- | :--- | 
 | **Web & Portfolio Development** | Git & GitHub, GitHub Pages, Jekyll, Markdown | 
 | **Operating Systems & Scripting** | Linux, Bash, OpenSSL | 
