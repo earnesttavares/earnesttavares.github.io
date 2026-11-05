@@ -10,56 +10,17 @@ This portfolio documents cybersecurity projects, labs, and workshops completed t
 
 ---
 
-### ⚒️ TOOLS, TECHNOLOGIES & FRAMEWORKS USED
+### ⚒️ TOOLS & TECHNOLOGIES USED
 
-**Web & Portfolio Development:** 
-* Git & GitHub
-* GitHub Pages
-* Jekyll
-* Markdown
-  
-<br>
-
-**Operating Systems & Scripting:** 
-* Linux
-* Bash
-* OpenSSL
-
-<br>
-
-**Network Security & Traffic Analysis:** 
-* Wireshark
-* Zeek
-* RITA
-* Snort
-* Nmap
-
-<br>
-
-**Security Frameworks & Methodologies:** 
-* MITRE ATT&CK Framework
-
-<br>
-
-**Offensive Security & Vulnerability Testing:** 
-* DVWA
-
-<br>
-
-**Security Operations & Digital Forensics:** 
-* Splunk
-* Volatility 3
-
-<br>
-
-**Cloud Security & AWS:** 
-* AWS EC2
-* IAM
-* Lambda
-* CloudWatch
-* CloudTrail
-* DynamoDB
-* AWS CloudShell
+| Domain | Tool, Technology & Frameworks | 
+| :--- | :--- | 
+| **Web & Portfolio Development** | Git & GitHub, GitHub Pages, Jekyll, Markdown | 
+| **Operating Systems & Scripting** | Linux, Bash, OpenSSL | 
+| **Network Security & Traffic Analysis** | Wireshark, Zeek, RITA, Snort, Nmap | 
+| **Security Frameworks & Methodologies** | MITRE ATT&CK Framework | 
+| **Offensive Security & Vulnerability Testing** | DVWA | 
+| **Security Operations & Digital Forensics** | Splunk, Volatility 3 | 
+| **Cloud Security & AWS** | AWS EC2, IAM, Lambda, CloudWatch, CloudTrail, DynamoDB, AWS CloudShell | 
 
 ---
 
