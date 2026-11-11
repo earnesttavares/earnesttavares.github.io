@@ -49,6 +49,6 @@ All rights reserved.
 
 ---
 
-█▓▒░ thanks for visiting ░▒▓█  
+█▓▒░ Thanks for Visiting! ░▒▓█  
 
 
