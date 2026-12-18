@@ -14,7 +14,7 @@ This portfolio documents cybersecurity projects, labs, and workshops completed t
 
 | Domain | Tools, Technologies & Frameworks | 
 | :--- | :--- | 
-| **Web & Portfolio Development** | Git & GitHub, GitHub Pages, Jekyll, Markdown | 
+| **Web & Portfolio Development** | Git & GitHub, GitHub Pages, Jekyll, Markdown, HTML, SCSS/CSS, YAML | 
 | **Operating Systems & Scripting** | Linux, Bash, OpenSSL | 
 | **Network Security & Traffic Analysis** | Wireshark, Zeek, RITA, Snort, Nmap | 
 | **Security Frameworks & Methodologies** | MITRE ATT&CK Framework | 
